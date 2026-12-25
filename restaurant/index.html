@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Comida Rica</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <p class="logo">Comida Rica</p>
+        <button type="button" id="menu-button" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir ou fermer le menu">&#9776;</button>
+        <nav id="main-nav" aria-label="Navigation principale">
+            <a href="#accueil">Accueil</a>
+            <a href="#carte">La carte</a>
+            <a href="#apropos">À propos</a>
+            <a href="#reservation">Réservation</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="accueil" class="hero">
+            <h1>Bienvenue chez Comida Rica</h1>
+            <p>La cuisine tunisienne, faite maison.</p>
+            <a href="#reservation">Réserver une table</a>
+        </section>
+
+        <section id="carte">
+            <h2>La carte</h2>
+            <div class="dishes">
+                <article>
+                    <img src="images/brik.svg" alt="Illustration d'une brik" width="320" height="200">
+                    <h3>Brik à l'œuf</h3>
+                    <p>6 TND</p>
+                </article>
+                <article>
+                    <img src="images/couscous.svg" alt="Illustration d'un couscous" width="320" height="200">
+                    <h3>Couscous à l'agneau</h3>
+                    <p>24 TND</p>
+                </article>
+                <article>
+                    <img src="images/the.svg" alt="Illustration d'un verre de thé" width="320" height="200">
+                    <h3>Thé à la menthe</h3>
+                    <p>4 TND</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="apropos">
+            <h2>À propos</h2>
+            <p>Comida Rica est un restaurant imaginaire qui propose des recettes traditionnelles dans une ambiance familiale.</p>
+        </section>
+
+        <section id="reservation">
+            <h2>Réservation</h2>
+            <form id="booking-form" novalidate>
+                <label for="name">Nom</label>
+                <input type="text" id="name" name="name" autocomplete="name">
+                <label for="date">Date</label>
+                <input type="date" id="date" name="date">
+                <label for="guests">Nombre de personnes</label>
+                <input type="number" id="guests" name="guests" min="1" max="20">
+                <button type="submit">Réserver</button>
+                <p id="booking-status" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Ouvert du mardi au dimanche, de 12h à 23h</p>
+        <address>Avenue de la Liberté, Tunis. Téléphone : <a href="tel:+21626575159">26 575 159</a></address>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
