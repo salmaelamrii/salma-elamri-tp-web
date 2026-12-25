@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pierre, Feuille, Ciseaux</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main>
+        <h1>Pierre, Feuille, Ciseaux</h1>
+        <p>Le premier à 5 points gagne.</p>
+        <p class="score">Vous : <span id="player-score">0</span> | Ordinateur : <span id="computer-score">0</span></p>
+        <div class="choices">
+            <button type="button" data-choice="pierre">&#9994; Pierre</button>
+            <button type="button" data-choice="feuille">&#9995; Feuille</button>
+            <button type="button" data-choice="ciseaux">&#9996; Ciseaux</button>
+        </div>
+        <p id="result" role="status">Faites votre choix.</p>
+        <button type="button" id="reset">Réinitialiser</button>
+        <section>
+            <h2>Historique</h2>
+            <ol id="history" reversed></ol>
+        </section>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
