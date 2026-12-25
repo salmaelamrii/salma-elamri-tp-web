@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Salma El Amri</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav aria-label="Navigation principale">
+        <a href="#presentation">Présentation</a>
+        <a href="#formation">Formation</a>
+        <a href="#competences">Compétences</a>
+        <a href="#contact">Contact</a>
+        <button type="button" id="theme-button">Mode sombre</button>
+    </nav>
+
+    <header id="presentation">
+        <img src="images/photo.jpg" alt="Photo de profil de Salma El Amri" width="160" height="160">
+        <div>
+            <h1>Salma El Amri</h1>
+            <p>Étudiante en 2ème année de licence en Informatique de gestion, spécialité E-Business. Créative et rigoureuse.</p>
+            <p><a href="mailto:amrisalma009@gmail.com">amrisalma009@gmail.com</a></p>
+        </div>
+    </header>
+
+    <main>
+        <section id="formation">
+            <h2>Formation</h2>
+            <article>
+                <h3>Licence en Informatique de gestion, spécialité E-Business</h3>
+                <p>École Supérieure d'Économie Numérique (ESEN), 2ème année</p>
+            </article>
+            <article>
+                <h3>Baccalauréat Économie et Gestion</h3>
+                <p>2025</p>
+            </article>
+        </section>
+
+        <section id="competences">
+            <h2>Compétences</h2>
+            <ul class="skills">
+                <li>Java</li>
+                <li>SQL</li>
+                <li>C++</li>
+                <li>HTML</li>
+                <li>CSS</li>
+            </ul>
+            <h3>Langues</h3>
+            <ul>
+                <li>Arabe : langue maternelle</li>
+                <li>Anglais : C1</li>
+                <li>Français : B2</li>
+                <li>Espagnol : B2</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p><a href="mailto:amrisalma009@gmail.com">amrisalma009@gmail.com</a></p>
+            <form id="contact-form" novalidate>
+                <label for="name">Nom</label>
+                <input type="text" id="name" name="name" autocomplete="name">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" autocomplete="email">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5"></textarea>
+                <button type="submit">Envoyer</button>
+                <p id="form-status" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Salma El Amri</p>
+    </footer>
+
+    <button type="button" id="top-button" hidden>Haut de page</button>
+    <script src="js/script.js"></script>
+</body>
+</html>
